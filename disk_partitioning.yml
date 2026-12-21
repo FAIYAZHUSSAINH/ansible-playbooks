@@ -1,0 +1,7 @@
+---
+- name: Configure LVM storage
+  hosts: storage
+  become: true
+
+  roles:
+    - disk_partitioning

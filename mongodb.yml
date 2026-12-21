@@ -1,0 +1,7 @@
+---
+- name: MongoDB Setup
+  hosts: database
+  become: true
+
+  roles:
+    - mongodb
