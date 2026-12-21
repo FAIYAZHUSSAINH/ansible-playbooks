@@ -1,7 +1,16 @@
+# ---
+# - name: Configure LVM storage
+#   hosts: storage
+#   become: true
+
+#   roles:
+#     - disk_partitioning
+
+
 ---
-- name: Configure LVM storage
+- name: Configure LVM Storage
   hosts: storage
   become: true
 
   roles:
-    - disk_partitioning
+    - faiyazhussainh.infrastructure.disk_partitioning
