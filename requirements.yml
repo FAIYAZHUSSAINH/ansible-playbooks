@@ -1,0 +1,5 @@
+---
+collections:
+  - name: https://github.com/FAIYAZHUSSAINH/ansible-roles.git
+    type: git
+    version: feature/task-3

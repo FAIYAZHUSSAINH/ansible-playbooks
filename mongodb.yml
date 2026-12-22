@@ -1,0 +1,17 @@
+# ---
+# - name: MongoDB Setup
+#   hosts: database
+#   become: true
+
+#   roles:
+#     - mongodb
+
+---
+- name: MongoDB Setup
+  hosts: database
+  become: true
+  tags:
+    - mongodb
+
+  roles:
+    - faiyazhussainh.infrastructure.mongodb

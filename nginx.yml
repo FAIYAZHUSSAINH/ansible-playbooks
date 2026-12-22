@@ -1,0 +1,22 @@
+# ---
+# - name: Nginx Setup
+#   hosts: web
+#   become: true
+
+#   roles:
+#     - nginx
+
+
+---
+- name: Nginx Setup
+  hosts: web
+  become: true
+  tags:
+    - nginx
+
+  roles:
+    - role: faiyazhussainh.infrastructure.nginx
+      vars:
+        nginx_document_root: /srv/company-website/html
+        nginx_page_title: "DevOps Website"
+        nginx_page_content: "Deployed using Ansible Galaxy"

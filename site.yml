@@ -1,0 +1,6 @@
+---
+- import_playbook: nginx.yml
+
+- import_playbook: disk_partitioning.yml
+
+- import_playbook: mongodb.yml
