@@ -11,6 +11,8 @@
 - name: Configure LVM Storage
   hosts: storage
   become: true
+  tags:
+    - storage
 
   roles:
     - faiyazhussainh.infrastructure.disk_partitioning

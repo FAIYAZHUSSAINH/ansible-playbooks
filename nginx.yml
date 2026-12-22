@@ -11,6 +11,8 @@
 - name: Nginx Setup
   hosts: web
   become: true
+  tags:
+    - nginx
 
   roles:
     - role: faiyazhussainh.infrastructure.nginx
