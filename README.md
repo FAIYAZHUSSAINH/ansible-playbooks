@@ -18,3 +18,10 @@ From the ansible-playbooks directory, run:
 export ANSIBLE_CONFIG="$(realpath ../ansible-roles/ansible.cfg)"
 
 ansible-playbook site.yml
+
+
+cp inventory.local.yml.example inventory.local.yml
+
+cp inventory.gcp_compute.yml.example inventory.gcp_compute.yml
+
+cp group_vars/all.yml.example group_vars/all.yml
